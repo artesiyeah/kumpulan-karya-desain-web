@@ -1,2 +1,2 @@
 # kumpulan-karya-desain-web
-Tira Artesia Dyah Lokeswari - K3525014
+Tiara Artesia Dyah Lokeswari - K3525014
