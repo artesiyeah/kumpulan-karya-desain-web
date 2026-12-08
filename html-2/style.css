@@ -1,0 +1,74 @@
+/* ===== Header ===== */
+#header{
+    margin: 10px 15px;
+    padding: 5px 0;
+    background: #4a7c59;
+    border-radius: 15px;
+}
+#header h1{
+    color: #ffffff;
+    text-align: center;
+    font-family: sans-serif;
+    text-shadow: 2px 2px #2f4f3a;
+}
+
+/* ===== Container (layout grid 12 kolom) ===== */
+#container{
+    margin: 10px 15px;
+    padding: 10px;
+    background: #e3f0e4;
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    column-gap: 12px;
+    border-radius: 15px;
+}
+
+/* ===== Sidebar (menu) ===== */
+#sidebar{
+    margin: 10px;
+    padding: 0 10px;
+    background: #c8e0ca;
+    grid-column: 1 / span 3;
+    border-radius: 10px;
+}
+#sidebar ul{
+    list-style-type: none;
+    padding: 10px;
+}
+#sidebar li{
+    margin: 10px 0;
+    background: #3f7d58;
+    color: #ffffff;
+    padding: 10px;
+    border-radius: 6px;
+}
+
+/* ===== Konten ===== */
+#konten{
+    margin: 10px;
+    padding: 10px;
+    background: #f4faf4;
+    grid-column: 4 / span 9;
+    border-radius: 10px;
+}
+#konten img{
+    display: block;
+    margin: 0 auto;
+    width: 30%;
+}
+.teks{
+    color: #2d4a36;
+}
+
+/* ===== Footer ===== */
+#footer{
+    margin: 10px 15px;
+    padding: 5px 0;
+    background: #b7d8bc;
+    border-radius: 15px;
+}
+#footer h3{
+    color: #1f4d33;
+    text-align: center;
+    font-family: monospace;
+}

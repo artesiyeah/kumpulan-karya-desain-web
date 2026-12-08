@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Bootstrap - Testimoni, Kritik, dan Saran</title>
+    <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            padding: 20px;
+        }
+        .box-header, .box-footer {
+            background-color: #e0e0e0;
+            padding: 15px 25px;
+            font-weight: bold;
+        }
+        .box-panel {
+            background-color: #e0e0e0;
+            padding: 20px;
+            height: 100%;
+        }
+        .box-title {
+            background-color: #ffffff;
+            padding: 8px 15px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .box-panel-half {
+            background-color: #e0e0e0;
+            padding: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Bagian Header: Nama dan NIM -->
+        <div class="row mb-3">
+            <div class="col-12">
+                <div class="box-header d-flex justify-content-between align-items-center">
+                    <span>TIARA ARTESIA DYAH LOKESWARI</span>
+                    <span>K3525014</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian Konten Utama: Testimoni (Kiri) serta Kritik & Saran (Kanan) -->
+        <div class="row g-3 mb-3">
+            <!-- Kolom Kiri: Testimoni -->
+            <div class="col-md-6 col-sm-12">
+                <div class="box-panel">
+                    <div class="box-title">TESTIMONI</div>
+                    <p>
+                        Mata kuliah Desain Web memberikan pemahaman praktis yang sangat bermanfaat dalam merancang antarmuka situs web yang modern, terstruktur, dan responsif. Melalui setiap modul praktikum mulai dari HTML dasar, CSS, Flexbox, hingga penggunaan framework Bootstrap, proses pembuatan tata letak halaman menjadi jauh lebih terarah dan efisien.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Kolom Kanan: Kritik & Saran -->
+            <div class="col-md-6 col-sm-12 d-flex flex-column justify-content-between gap-3">
+                <div class="box-panel-half flex-fill">
+                    <div class="box-title">KRITIK</div>
+                    <p>
+                        Beberapa potongan kode pada modul praktikum masih menggunakan atribut versi Bootstrap 4 (seperti <code>data-toggle</code> dan <code>font-weight-bold</code>), sehingga perlu sedikit penyesuaian sintaks saat dijalankan menggunakan file pustaka Bootstrap 5.
+                    </p>
+                </div>
+
+                <div class="box-panel-half flex-fill">
+                    <div class="box-title">SARAN</div>
+                    <p>
+                        Diharapkan contoh kode pada modul praktikum ke depannya dapat diperbarui sepenuhnya mengikuti dokumentasi Bootstrap 5 terbaru serta ditambahkan studi kasus komponen interaktif seperti modal atau carousel.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bagian Footer -->
+        <div class="row">
+            <div class="col-12">
+                <footer class="box-footer text-center">
+                    FOOTER © 2026 - Praktikum Desain Web PTIK FKIP UNS
+                </footer>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap/js/bootstrap.min.js"></script>
+</body>
+</html>

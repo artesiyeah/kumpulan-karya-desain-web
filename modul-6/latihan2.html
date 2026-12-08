@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 2 - Highlight Paragraf</title>
+    <style>
+        body { font-family: "Times New Roman", serif; margin: 30px; line-height: 1.5; }
+        .highlight-aktif {
+            color: red;
+            background-color: yellow;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h3>PTIK FKIP UNS</h3>
+    <p>
+        The <span class="target">Faculty of Teacher Training and Education</span>, Sebelas Maret University, Surakarta is an Educational Personnel Education Institution (LPTK) which has 24 study programs in 6 majors. Each study program has its own characteristics in producing superior, strong and intelligent educational staff.
+    </p>
+    <p>
+        The <span class="target">Informatics and Computer Technology Education (PTIK)</span> study program is planned to take shelter in the management of the <span class="target">Engineering and Vocational Education (PTK)</span> department. This placement revises our previous statement, where the PTIK study program is under the P.MIPA department. PTIK is a study program that will produce graduates who are prioritized to teach in <span class="target">vocational/vocational</span> programs. So, it would be better if PTIK was under the PTK department which oversees vocational programs such as <span class="target">Building Engineering Education</span>, and <span class="target">Mechanical Engineering Education</span>. To meet the needs of lecturers in the field of information technology that cannot be met by the PTK department, PTIK will conduct <span class="target">resource sharing</span> with the mathematics study program.
+    </p>
+
+    <button onclick="toggleHighlight()">Highlight Paragraf</button>
+
+    <script>
+        function toggleHighlight() {
+            var elemenTarget = document.querySelectorAll('.target');
+            for (var i = 0; i < elemenTarget.length; i++) {
+                elemenTarget[i].classList.toggle('highlight-aktif');
+            }
+        }
+    </script>
+</body>
+</html>
